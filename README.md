@@ -51,7 +51,7 @@ Before you open it to the public:
 - The daily limit is per internet address. People who share one, such as an office, share the 20 questions.
 - Confirm the use of the CGIAR Sustainable Farming logo and pattern, and ask for the vector file of the logo, with CGIAR communications.
 
-A planning question with a brief cost about USD 0.07 in tests in December 2026.
+A planning question with a brief cost about USD 0.03 on average in tests with Claude Sonnet 5.6 in December 2026.
 
 ## How it keeps figures honest
 

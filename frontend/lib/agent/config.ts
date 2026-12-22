@@ -1,5 +1,5 @@
 /** Everything about the model and its limits, in one place. */
-export const MODEL = "anthropic/claude-opus-5.6";
+export const MODEL = "anthropic/claude-sonnet-5.6";
 export const EFFORT = "medium";
 /** Model calls per question. The last one must be a reply, not another tool. */
 export const MAX_STEPS = 12;
