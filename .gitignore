@@ -1,34 +1,49 @@
 # Secrets
 .env
 .env.*
-**/.env
-**/.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+secrets/
 
 # Dependencies and builds
 node_modules/
 .next/
 out/
+build/
+dist/
 *.tsbuildinfo
 next-env.d.ts
 .vercel/
 
 # Python
 .venv/
+venv/
 __pycache__/
+*.pyc
 .pytest_cache/
+.ruff_cache/
 
 # Raw downloads (rebuilt by data-pipeline)
 data-pipeline/raw/
 # Published maps and survey records: get them from Zenodo
 /data/
 
+# Technical report and its build files: kept locally, shared through CGSpace
+docs/report/
 # Publisher copyright: do not redistribute
 docs/*.pdf
 
-# Test output
+# Test output and logs
 coverage/
 *.log
-.DS_Store
 
-# Report build page (rebuilt by docs/report/build.mjs)
-docs/report/report.html
+# Editor, system and personal files
+.claude/settings.local.json
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*

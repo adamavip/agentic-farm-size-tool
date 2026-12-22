@@ -9,7 +9,6 @@ It has three ways in, and all three use the same calculations:
 - **The assistant**: a chat that finds the place, runs the numbers, writes a brief and asks before it runs a scenario or draws a survey sample.
 - **The map**: click a district to see its figures. This uses no AI.
 - **The MCP endpoint**, `/api/mcp`: partners can use the same 12 tools from their own AI assistant. See [docs/tools.md](docs/tools.md).
-- **The technical report**, [docs/report/Farm-Size-Assistant-technical-report.pdf](docs/report/Farm-Size-Assistant-technical-report.pdf). To rebuild it, run `npm install` and `npm run build` in `docs/report` (needs Microsoft Edge). `maps.py` redraws its maps from the published rasters.
 
 ## Run it on your computer
 
