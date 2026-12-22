@@ -1,0 +1,140 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-noto-sans);
+  --font-serif: var(--font-noto-serif);
+  --font-mono: ui-monospace, "SFMono-Regular", Consolas, monospace;
+  --font-heading: var(--font-noto-sans);
+  --color-brand-5: var(--brand-5);
+  --color-brand-10: var(--brand-10);
+  --color-brand-20: var(--brand-20);
+  --color-brand-30: var(--brand-30);
+  --color-brand-50: var(--brand-50);
+  --color-brand-60: var(--brand-60);
+  --color-brand-70: var(--brand-70);
+  --color-brand-80: var(--brand-80);
+  --color-programme: var(--programme);
+  --color-programme-soft: var(--programme-soft);
+  --color-chart-2: var(--chart-2);
+  --color-chart-1: var(--chart-1);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+  --radius-3xl: calc(var(--radius) * 2.2);
+  --radius-4xl: calc(var(--radius) * 2.6);
+}
+
+:root {
+  /* CGIAR brand greens and greys, from cgiar.org. The app has one light theme. */
+  --brand-5: #e6fff9;
+  --brand-10: #9dffe8;
+  --brand-20: #58fbd4;
+  --brand-30: #18f2be;
+  --brand-50: #00b389;
+  --brand-60: #008c6b;
+  --brand-70: #06604b;
+  --brand-80: #033529;
+  --brand-90: #02221a;
+  /* Sustainable Farming programme colours. */
+  --programme: #494b31;
+  --programme-soft: #a8a07d;
+
+  --background: #ffffff;
+  --foreground: #1e1d1d;
+  --card: #ffffff;
+  --card-foreground: #1e1d1d;
+  --popover: #ffffff;
+  --popover-foreground: #1e1d1d;
+  --primary: var(--brand-70);
+  --primary-foreground: #ffffff;
+  --secondary: var(--brand-5);
+  --secondary-foreground: var(--brand-80);
+  --muted: #f5f5f5;
+  --muted-foreground: #5c5c5c;
+  --accent: var(--brand-5);
+  --accent-foreground: var(--brand-80);
+  --destructive: #db1616;
+  --border: #d9d9d9;
+  --input: #a8a8a8;
+  --ring: #3c00ff;
+  /* Checked for colour blindness and contrast on white. */
+  --chart-1: #008c6b;
+  --chart-2: #b8791a;
+  --radius: 0.25rem;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+  html {
+    @apply font-sans;
+  }
+}
+
+/* The Sustainable Farming pattern, drawn as on cgiar.org: olive on khaki. */
+.programme-pattern {
+  position: relative;
+  background-color: var(--programme-soft);
+}
+.programme-pattern::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-color: var(--programme);
+  mask: url("/brand/sustainable-farming-pattern-0.svg") repeat;
+  mask-size: 260px auto;
+}
+
+.mapboxgl-map {
+  font-family: inherit;
+}
+
+@media print {
+  @page {
+    size: A4;
+    margin: 12mm;
+  }
+  html,
+  body,
+  .print-root {
+    display: block !important;
+    height: auto !important;
+    overflow: visible !important;
+    background: #fff;
+  }
+  .no-print {
+    display: none !important;
+  }
+  * {
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+}

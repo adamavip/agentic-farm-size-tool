@@ -1,0 +1,994 @@
+{
+ "built": "2026-12-22",
+ "cells": 55827,
+ "cell_size_deg": 0.08333299999999999,
+ "columns": [
+  "lon",
+  "lat",
+  "farms",
+  "cropland_ha",
+  "mean_farm_ha",
+  "population_per_km2",
+  "cattle_head",
+  "rainfall_mm",
+  "maize_potential_kg_ha",
+  "travel_minutes"
+ ],
+ "percentiles": 100,
+ "percentile_scale_ha": 0.001,
+ "origin": [
+  -17.500650000000004,
+  27.333584000000002
+ ],
+ "areas": {
+  "0": 44,
+  "1": 580,
+  "2": 4505
+ },
+ "checks": {
+  "farms": {
+   "map": 80729117.4664,
+   "paper": 75000000.0,
+   "difference_pct": 7.6
+  },
+  "under_0_5": {
+   "map": 25427798.2331,
+   "paper": 24000000.0,
+   "difference_pct": 5.9
+  },
+  "under_1": {
+   "map": 41845681.7745,
+   "paper": 40000000.0,
+   "difference_pct": 4.6
+  },
+  "median_ha": {
+   "map": 0.93,
+   "paper": 0.9,
+   "difference_pct": 3.3
+  },
+  "mean_ha": {
+   "map": 1.6966,
+   "paper": 1.7,
+   "difference_pct": -0.2
+  }
+ },
+ "largest_sum_gap": 7.458079376299054e-09,
+ "farms_placed_by_nearest_region": 440,
+ "maps": {
+  "nb_farms_per_grid_cell.tif": "36c014342204cef560261615b829260f",
+  "qrf_100quantiles_predictions_africa.tif": "42174d55b3b065099bd091145a692f9d",
+  "stacked_rasters_africa.tif": "27b064ce56fa32727bb90ea9085793c2"
+ },
+ "outputs": {
+  "cells.bin": "d8eb976b552dc31aa59d07f536ade5d294992bd59d8e7e29a0c00bc158e3b90b",
+  "weights.bin": "30d0f3bc7b20b74dbe542abc44846addb7d084a07f71421ae851685713e0bec3",
+  "areas.json": "38ebbd410e222857c607cda0753f60a3034eaf668eff27c9079d0d5cbd67fc01"
+ },
+ "boundaries": [
+  {
+   "iso": "AGO",
+   "level": "ADM0",
+   "source": "Open Street Map",
+   "year": "2021",
+   "licence": "Creative Commons Attribution-ShareAlike 2.0"
+  },
+  {
+   "iso": "AGO",
+   "level": "ADM1",
+   "source": "U.S. Census Bureau",
+   "year": "2021",
+   "licence": "Public Domain"
+  },
+  {
+   "iso": "AGO",
+   "level": "ADM2",
+   "source": "geoBoundaries, Wikimedia Commons",
+   "year": "2006",
+   "licence": "Public Domain"
+  },
+  {
+   "iso": "BDI",
+   "level": "ADM0",
+   "source": "geoBoundaries, Wikimedia Commons",
+   "year": "2006",
+   "licence": "Public Domain"
+  },
+  {
+   "iso": "BDI",
+   "level": "ADM1",
+   "source": "geoBoundaries, Wikimedia",
+   "year": "2014",
+   "licence": "CC0 1.0 Universal (CC0 1.0) Public Domain Dedication"
+  },
+  {
+   "iso": "BDI",
+   "level": "ADM2",
+   "source": "New York University Spatial Data Repository, Stanford University, Map Maker Limited",
+   "year": "2007",
+   "licence": "Public Domain"
+  },
+  {
+   "iso": "BEN",
+   "level": "ADM0",
+   "source": "geoBoundaries, Wikimedia Commons",
+   "year": "2012",
+   "licence": "Public Domain"
+  },
+  {
+   "iso": "BEN",
+   "level": "ADM1",
+   "source": "geoBoundaries, Wikimedia Commons",
+   "year": "2012",
+   "licence": "Public Domain"
+  },
+  {
+   "iso": "BEN",
+   "level": "ADM2",
+   "source": "Map Maker Ltd., Stanford earthworks",
+   "year": "2007",
+   "licence": "Public Domain"
+  },
+  {
+   "iso": "BFA",
+   "level": "ADM0",
+   "source": "GeoBoundaries, World Bank",
+   "year": "2017",
+   "licence": "Creative Commons Attribution 4.0 (CC BY 4.0)"
+  },
+  {
+   "iso": "BFA",
+   "level": "ADM1",
+   "source": "World Bank",
+   "year": "2017",
+   "licence": "Creative Commons Attribution 4.0 (CC BY 4.0)"
+  },
+  {
+   "iso": "BFA",
+   "level": "ADM2",
+   "source": "World Bank",
+   "year": "2017",
+   "licence": "Creative Commons Attribution 4.0 (CC BY 4.0)"
+  },
+  {
+   "iso": "BWA",
+   "level": "ADM0",
+   "source": "geoBoundaries, RCMRD",
+   "year": "2015",
+   "licence": "Public Domain"
+  },
+  {
+   "iso": "BWA",
+   "level": "ADM1",
+   "source": "OpenStreetMap, Wambacher",
+   "year": "2017",
+   "licence": "Creative Commons Attribution-ShareAlike 2.0"
+  },
+  {
+   "iso": "BWA",
+   "level": "ADM2",
+   "source": "RCMRD",
+   "year": "2015",
+   "licence": "Public Domain"
+  },
+  {
+   "iso": "CAF",
+   "level": "ADM0",
+   "source": "geoBoundaries, Wikimedia",
+   "year": "2006",
+   "licence": "Creative Commons Attribution 2.5 Generic"
+  },
+  {
+   "iso": "CAF",
+   "level": "ADM1",
+   "source": "geoBoundaries, Wikimedia",
+   "year": "2006",
+   "licence": "Creative Commons Attribution 2.5 Generic"
+  },
+  {
+   "iso": "CAF",
+   "level": "ADM2",
+   "source": "geoBoundaries, UNHCR",
+   "year": "2015",
+   "licence": "Creative Commons Attribution 3.0 License"
+  },
+  {
+   "iso": "CIV",
+   "level": "ADM0",
+   "source": "Natural Earth",
+   "year": "2018",
+   "licence": "Public Domain"
+  },
+  {
+   "iso": "CIV",
+   "level": "ADM1",
+   "source": "World Bank Group, OCHA Côte d’Ivoire",
+   "year": "2016",
+   "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)"
+  },
+  {
+   "iso": "CIV",
+   "level": "ADM2",
+   "source": "World Bank",
+   "year": "2016",
+   "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)"
+  },
+  {
+   "iso": "CMR",
+   "level": "ADM0",
+   "source": "geoBoundaries, Wikimedia",
+   "year": "2016",
+   "licence": "Creative Commons Attribution 3.0 License"
+  },
+  {
+   "iso": "CMR",
+   "level": "ADM1",
+   "source": "geoBoundaries, Wikimedia",
+   "year": "2016",
+   "licence": "Creative Commons Attribution 3.0 License"
+  },
+  {
+   "iso": "CMR",
+   "level": "ADM2",
+   "source": "Open Africa",
+   "year": "2016",
+   "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)"
+  },
+  {
+   "iso": "COD",
+   "level": "ADM0",
+   "source": "OpenStreetMap, Wambacher",
+   "year": "2017",
+   "licence": "Open Data Commons Open Database License 1.0"
+  },
+  {
+   "iso": "COD",
+   "level": "ADM1",
+   "source": "OpenStreetMap, Wambacher",
+   "year": "2017",
+   "licence": "Open Data Commons Open Database License 1.0"
+  },
+  {
+   "iso": "COD",
+   "level": "ADM2",
+   "source": "Referenciel Géographique Commun, OCHA DR Congo",
+   "year": "2019",
+   "licence": "Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)"
+  },
+  {
+   "iso": "COG",
+   "level": "ADM0",
+   "source": "OpenStreetMap, Wambacher",
+   "year": "2017",
+   "licence": "Open Data Commons Open Database License 1.0"
+  },
+  {
+   "iso": "COG",
+   "level": "ADM1",
+   "source": "OpenStreetMap, Wambacher",
+   "year": "2017",
+   "licence": "Open Data Commons Open Database License 1.0"
+  },
+  {
+   "iso": "COG",
+   "level": "ADM2",
+   "source": "New York University Spatial Data Repository, Stanford University, Map Maker Limited",
+   "year": "2007",
+   "licence": "Public Domain"
+  },
+  {
+   "iso": "DJI",
+   "level": "ADM0",
+   "source": "Natural Earth",
+   "year": "2021",
+   "licence": "Public Domain"
+  },
+  {
+   "iso": "DJI",
+   "level": "ADM1",
+   "source": "Natural Earth",
+   "year": "2021",
+   "licence": "Public Domain"
+  },
+  {
+   "iso": "DJI",
+   "level": "ADM2",
+   "source": "FEWS, OCHA FISS",
+   "year": "2020",
+   "licence": "Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)"
+  },
+  {
+   "iso": "ERI",
+   "level": "ADM0",
+   "source": "OpenStreetMap, Wambacher",
+   "year": "2017",
+   "licence": "Open Data Commons Open Database License 1.0"
+  },
+  {
+   "iso": "ERI",
+   "level": "ADM1",
+   "source": "OpenStreetMap, Wambacher",
+   "year": "2017",
+   "licence": "Open Data Commons Open Database License 1.0"
+  },
+  {
+   "iso": "ERI",
+   "level": "ADM2",
+   "source": "OCHA ROSEA, OCHA ROSEA",
+   "year": "2020",
+   "licence": "Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)"
+  },
+  {
+   "iso": "ETH",
+   "level": "ADM0",
+   "source": "Open Africa, Code for Ethiopia",
+   "year": "2016",
+   "licence": "Open Data Commons Open Database License 1.0"
+  },
+  {
+   "iso": "ETH",
+   "level": "ADM1",
+   "source": "Open Africa, Code for Ethiopia",
+   "year": "2016",
+   "licence": "Creative Commons Attribution 4.0 (CC BY 4.0)"
+  },
+  {
+   "iso": "ETH",
+   "level": "ADM2",
+   "source": "Open Africa, Code for Ethiopia",
+   "year": "2016",
+   "licence": "Open Data Commons Open Database License 1.0"
+  },
+  {
+   "iso": "GAB",
+   "level": "ADM0",
+   "source": "geoBoundaries, Wikipedia",
+   "year": "2005",
+   "licence": "Creative Commons Attribution-ShareAlike 3.0 Unported"
+  },
+  {
+   "iso": "GAB",
+   "level": "ADM1",
+   "source": "geoBoundaries, Wikipedia",
+   "year": "2005",
+   "licence": "Creative Commons Attribution-ShareAlike 3.0 Unported"
+  },
+  {
+   "iso": "GAB",
+   "level": "ADM2",
+   "source": "geoBoundaries, Wikimedia",
+   "year": "2018",
+   "licence": "Creative Commons Attribution 3.0 License"
+  },
+  {
+   "iso": "GHA",
+   "level": "ADM0",
+   "source": "Stanford Digital Repository",
+   "year": "2007",
+   "licence": "Public Domain"
+  },
+  {
+   "iso": "GHA",
+   "level": "ADM1",
+   "source": "Open Street Map",
+   "year": "2021",
+   "licence": "Creative Commons Attribution-ShareAlike 2.0"
+  },
+  {
+   "iso": "GHA",
+   "level": "ADM2",
+   "source": "USAID Ghana HPNO, Ghana Statistical Service",
+   "year": "2019",
+   "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)"
+  },
+  {
+   "iso": "GIN",
+   "level": "ADM0",
+   "source": "OSM Boundaries",
+   "year": "2020",
+   "licence": "Creative Commons Attribution-ShareAlike 2.0"
+  },
+  {
+   "iso": "GIN",
+   "level": "ADM1",
+   "source": "World Food Programme, OCHA ROWCA",
+   "year": "2017",
+   "licence": "Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)"
+  },
+  {
+   "iso": "GIN",
+   "level": "ADM2",
+   "source": "World Food Programme, OCHA ROWCA",
+   "year": "2017",
+   "licence": "Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)"
+  },
+  {
+   "iso": "GMB",
+   "level": "ADM0",
+   "source": "geoBoundaries, Knippenberg, Erwin, & Moritz, Meyer. “The Hidden Potential of Mobile Phone Data Insights on COVID-19 in the Gambia.” The World Bank Data Catalog",
+   "year": "2020",
+   "licence": "Creative Commons Attribution 4.0 (CC BY 4.0)"
+  },
+  {
+   "iso": "GMB",
+   "level": "ADM1",
+   "source": "Knippenberg, Erwin, & Moritz, Meyer. “The Hidden Potential of Mobile Phone Data Insights on COVID-19 in the Gambia.” Data Blog, The World Bank Data Catalog",
+   "year": "2020",
+   "licence": "Creative Commons Attribution 4.0 (CC BY 4.0)"
+  },
+  {
+   "iso": "GMB",
+   "level": "ADM2",
+   "source": "geoBoundaries, Knippenberg, Erwin, & Moritz, Meyer. “The Hidden Potential of Mobile Phone Data Insights on COVID-19 in the Gambia.” The World Bank Data Catalog",
+   "year": "2020",
+   "licence": "Creative Commons Attribution 4.0 (CC BY 4.0)"
+  },
+  {
+   "iso": "GNB",
+   "level": "ADM0",
+   "source": "OpenStreetMap, Wambacher",
+   "year": "2017",
+   "licence": "Open Data Commons Open Database License 1.0"
+  },
+  {
+   "iso": "GNB",
+   "level": "ADM1",
+   "source": "OpenStreetMap, Wambacher",
+   "year": "2017",
+   "licence": "Open Data Commons Open Database License 1.0"
+  },
+  {
+   "iso": "GNB",
+   "level": "ADM2",
+   "source": "OpenStreetMap, Wambacher",
+   "year": "2017",
+   "licence": "Open Data Commons Open Database License 1.0"
+  },
+  {
+   "iso": "GNQ",
+   "level": "ADM0",
+   "source": "OpenStreetMap, Wambacher",
+   "year": "2016",
+   "licence": "Open Data Commons Open Database License 1.0"
+  },
+  {
+   "iso": "GNQ",
+   "level": "ADM1",
+   "source": "OpenStreetMap, Wambacher",
+   "year": "2016",
+   "licence": "Open Data Commons Open Database License 1.0"
+  },
+  {
+   "iso": "GNQ",
+   "level": "ADM2",
+   "source": "World Resources Institute, Congo Forest Basin Atlas",
+   "year": "2013",
+   "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)"
+  },
+  {
+   "iso": "KEN",
+   "level": "ADM0",
+   "source": "RCMRD GeoPortal, geoBoundaries",
+   "year": "2020",
+   "licence": "Public Domain"
+  },
+  {
+   "iso": "KEN",
+   "level": "ADM1",
+   "source": "RCMRD GeoPortal, Africa GeoPortal",
+   "year": "2020",
+   "licence": "Public Domain"
+  },
+  {
+   "iso": "KEN",
+   "level": "ADM2",
+   "source": "IEBC, OCHA ROSEA",
+   "year": "2020",
+   "licence": "Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)"
+  },
+  {
+   "iso": "LBR",
+   "level": "ADM0",
+   "source": "UNMIL, OCHA ROWCA",
+   "year": "2021",
+   "licence": "Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)"
+  },
+  {
+   "iso": "LBR",
+   "level": "ADM1",
+   "source": "UNMIL, OCHA ROWCA",
+   "year": "2021",
+   "licence": "Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)"
+  },
+  {
+   "iso": "LBR",
+   "level": "ADM2",
+   "source": "UNMIL, OCHA ROWCA",
+   "year": "2021",
+   "licence": "Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)"
+  },
+  {
+   "iso": "LSO",
+   "level": "ADM0",
+   "source": "OpenStreetMap, Wambacher",
+   "year": "2017",
+   "licence": "Open Data Commons Open Database License 1.0"
+  },
+  {
+   "iso": "LSO",
+   "level": "ADM1",
+   "source": "OpenStreetMap, Wambacher",
+   "year": "2017",
+   "licence": "Open Data Commons Open Database License 1.0"
+  },
+  {
+   "iso": "LSO",
+   "level": "ADM2",
+   "source": "FAO and the Ministry of Local Government, OCHA ROSEA",
+   "year": "2020",
+   "licence": "Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)"
+  },
+  {
+   "iso": "MDG",
+   "level": "ADM0",
+   "source": "OpenStreetMap, Wambacher",
+   "year": "2017",
+   "licence": "Open Data Commons Open Database License 1.0"
+  },
+  {
+   "iso": "MDG",
+   "level": "ADM1",
+   "source": "OpenStreetMap, Wambacher",
+   "year": "2017",
+   "licence": "Open Data Commons Open Database License 1.0"
+  },
+  {
+   "iso": "MDG",
+   "level": "ADM2",
+   "source": "Madagascar National Disaster Management Office (BNGRC), OCHA ROSA",
+   "year": "2020",
+   "licence": "Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)"
+  },
+  {
+   "iso": "MLI",
+   "level": "ADM0",
+   "source": "DNCT - Direction Nationale des Colelctivités Territorielles, DNP - Direction Nationale de la Population, United Nations Office for the Coordination of Humanitarian Affairs, Mali",
+   "year": "2015",
+   "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)"
+  },
+  {
+   "iso": "MLI",
+   "level": "ADM1",
+   "source": "DNCT - Direction Nationale des Collectivités Territoriales, United Nations Office for the Coordination of Humanitarian Affairs, Mali",
+   "year": "2021",
+   "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)"
+  },
+  {
+   "iso": "MLI",
+   "level": "ADM2",
+   "source": "DNCT - Direction Nationale des Colelctivités Territorielles, DNP - Direction Nationale de la Population, United Nations Office for the Coordination of Humanitarian Affairs, Mali",
+   "year": "2017",
+   "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)"
+  },
+  {
+   "iso": "MOZ",
+   "level": "ADM0",
+   "source": "OpenStreetMap, Wambacher",
+   "year": "2017",
+   "licence": "Open Data Commons Open Database License 1.0"
+  },
+  {
+   "iso": "MOZ",
+   "level": "ADM1",
+   "source": "OpenStreetMap, Wambacher",
+   "year": "2017",
+   "licence": "Open Data Commons Open Database License 1.0"
+  },
+  {
+   "iso": "MOZ",
+   "level": "ADM2",
+   "source": "Mozambique INE (Instituto Nacional de Estatistica), OCHA ROSEA",
+   "year": "2019",
+   "licence": "Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)"
+  },
+  {
+   "iso": "MRT",
+   "level": "ADM0",
+   "source": "World Food Programme and OCHA",
+   "year": "2020",
+   "licence": "Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)"
+  },
+  {
+   "iso": "MRT",
+   "level": "ADM1",
+   "source": "Princeton University Library",
+   "year": "2015",
+   "licence": "Creative Commons Attribution-ShareAlike 3.0 Unported"
+  },
+  {
+   "iso": "MRT",
+   "level": "ADM2",
+   "source": "World Food Programme, OCHA ROWCA",
+   "year": "2020",
+   "licence": "Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)"
+  },
+  {
+   "iso": "MWI",
+   "level": "ADM0",
+   "source": "OpenStreetMap, Wambacher",
+   "year": "2017",
+   "licence": "Open Data Commons Open Database License 1.0"
+  },
+  {
+   "iso": "MWI",
+   "level": "ADM1",
+   "source": "OpenStreetMap, Wambacher",
+   "year": "2017",
+   "licence": "Open Data Commons Open Database License 1.0"
+  },
+  {
+   "iso": "MWI",
+   "level": "ADM2",
+   "source": "National Statistics Office of Malawi, OCHA ROSEA",
+   "year": "2020",
+   "licence": "Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)"
+  },
+  {
+   "iso": "NAM",
+   "level": "ADM0",
+   "source": "geoBoundaries, Wikimedia",
+   "year": "2014",
+   "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)"
+  },
+  {
+   "iso": "NAM",
+   "level": "ADM1",
+   "source": "Natural Earth",
+   "year": "2022",
+   "licence": "Public Domain"
+  },
+  {
+   "iso": "NAM",
+   "level": "ADM2",
+   "source": "Stanford Digital Repository, Namibia Statistics Agency",
+   "year": "2007",
+   "licence": "Public Domain"
+  },
+  {
+   "iso": "NER",
+   "level": "ADM0",
+   "source": "geoBoundaries, Open Street Map, Converted Lines into Polygon Layer",
+   "year": "2017",
+   "licence": "Creative Commons Attribution-ShareAlike 2.0"
+  },
+  {
+   "iso": "NER",
+   "level": "ADM1",
+   "source": "IPUMS DHS",
+   "year": "2012",
+   "licence": "Open Data Commons Open Database License 1.0"
+  },
+  {
+   "iso": "NER",
+   "level": "ADM2",
+   "source": "geoBoundaries, City Population",
+   "year": "2018",
+   "licence": "Creative Commons Attribution 3.0 License"
+  },
+  {
+   "iso": "NGA",
+   "level": "ADM0",
+   "source": "GRID3",
+   "year": "2022",
+   "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)"
+  },
+  {
+   "iso": "NGA",
+   "level": "ADM1",
+   "source": "GRID3",
+   "year": "2022",
+   "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)"
+  },
+  {
+   "iso": "NGA",
+   "level": "ADM2",
+   "source": "GRID3",
+   "year": "2022",
+   "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)"
+  },
+  {
+   "iso": "RWA",
+   "level": "ADM0",
+   "source": "Sentinel-2 10-Meter Land Use/LandCover",
+   "year": "2021",
+   "licence": "Creative Commons Attribution 4.0 (CC BY 4.0)"
+  },
+  {
+   "iso": "RWA",
+   "level": "ADM1",
+   "source": "The Rwanda Geo Portal",
+   "year": "2020",
+   "licence": "Creative Commons Attribution 4.0 (CC BY 4.0)"
+  },
+  {
+   "iso": "RWA",
+   "level": "ADM2",
+   "source": "Open Data Rwanda",
+   "year": "2012",
+   "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)"
+  },
+  {
+   "iso": "SDN",
+   "level": "ADM0",
+   "source": "Information Management Working Group (IMWG), OCHA ROSEA",
+   "year": "2020",
+   "licence": "Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)"
+  },
+  {
+   "iso": "SDN",
+   "level": "ADM1",
+   "source": "Information Management Working Group (IMWG), OCHA ROSEA",
+   "year": "2020",
+   "licence": "Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)"
+  },
+  {
+   "iso": "SDN",
+   "level": "ADM2",
+   "source": "OCHA ROSEA, Information Management Working Group",
+   "year": "2020",
+   "licence": "Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)"
+  },
+  {
+   "iso": "SEN",
+   "level": "ADM0",
+   "source": "Government of Senegal, OCHA ROWCA",
+   "year": "2019",
+   "licence": "Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)"
+  },
+  {
+   "iso": "SEN",
+   "level": "ADM1",
+   "source": "Government of Senegal, OCHA ROWCA",
+   "year": "2019",
+   "licence": "Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)"
+  },
+  {
+   "iso": "SEN",
+   "level": "ADM2",
+   "source": "Government of Senegal, OCHA ROWCA",
+   "year": "2019",
+   "licence": "Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)"
+  },
+  {
+   "iso": "SLE",
+   "level": "ADM0",
+   "source": "openAfrica, geoBoundaries",
+   "year": "2016",
+   "licence": "Creative Commons Attribution 4.0 (CC BY 4.0)"
+  },
+  {
+   "iso": "SLE",
+   "level": "ADM1",
+   "source": "Government of Sierra Leone, OCHA ROWCA",
+   "year": "2014",
+   "licence": "Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)"
+  },
+  {
+   "iso": "SLE",
+   "level": "ADM2",
+   "source": "Government of Sierra Leone, OCHA ROWCA",
+   "year": "2017",
+   "licence": "Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)"
+  },
+  {
+   "iso": "SOM",
+   "level": "ADM0",
+   "source": "United National Development Programme (UNDP), OCHA Somalia",
+   "year": "2021",
+   "licence": "Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)"
+  },
+  {
+   "iso": "SOM",
+   "level": "ADM1",
+   "source": "OpenStreetMap, Wambacher",
+   "year": "2015",
+   "licence": "Open Data Commons Open Database License 1.0"
+  },
+  {
+   "iso": "SOM",
+   "level": "ADM2",
+   "source": "Global Polio Eradication Initiative (GPEI), Frank Salet",
+   "year": "2022",
+   "licence": "Creative Commons Attribution 4.0 (CC BY 4.0)"
+  },
+  {
+   "iso": "SSD",
+   "level": "ADM0",
+   "source": "South Sudan Information Management Working Group (IMWG), National Bureau of Statistics (NBS), and OCHA, OCHA South Sudan",
+   "year": "2020",
+   "licence": "Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)"
+  },
+  {
+   "iso": "SSD",
+   "level": "ADM1",
+   "source": "South Sudan Information Management Working Group (IMWG), National Bureau of Statistics (NBS), and OCHA, OCHA South Sudan",
+   "year": "2020",
+   "licence": "Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)"
+  },
+  {
+   "iso": "SSD",
+   "level": "ADM2",
+   "source": "South Sudan Information Management Working Group (IMWG), National Bureau of Statistics (NBS), and OCHA, OCHA South Sudan",
+   "year": "2020",
+   "licence": "Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)"
+  },
+  {
+   "iso": "SWZ",
+   "level": "ADM0",
+   "source": "OpenStreetMap, Wambacher",
+   "year": "2017",
+   "licence": "Open Data Commons Open Database License 1.0"
+  },
+  {
+   "iso": "SWZ",
+   "level": "ADM1",
+   "source": "OpenStreetMap, Wambacher",
+   "year": "2017",
+   "licence": "Open Data Commons Open Database License 1.0"
+  },
+  {
+   "iso": "SWZ",
+   "level": "ADM2",
+   "source": "OpenStreetMap, Wambacher",
+   "year": "2017",
+   "licence": "Open Data Commons Open Database License 1.0"
+  },
+  {
+   "iso": "TCD",
+   "level": "ADM0",
+   "source": "OpenStreetMap, Wambacher",
+   "year": "2017",
+   "licence": "Open Data Commons Open Database License 1.0"
+  },
+  {
+   "iso": "TCD",
+   "level": "ADM1",
+   "source": "OpenStreetMap, Wambacher",
+   "year": "2017",
+   "licence": "Open Data Commons Open Database License 1.0"
+  },
+  {
+   "iso": "TCD",
+   "level": "ADM2",
+   "source": "OCHA Chad, OCHA Chad",
+   "year": "2019",
+   "licence": "Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)"
+  },
+  {
+   "iso": "TGO",
+   "level": "ADM0",
+   "source": "OpenStreetMap, Wambacher",
+   "year": "2017",
+   "licence": "Open Data Commons Open Database License 1.0"
+  },
+  {
+   "iso": "TGO",
+   "level": "ADM1",
+   "source": "OpenStreetMap, Wambacher",
+   "year": "2017",
+   "licence": "Open Data Commons Open Database License 1.0"
+  },
+  {
+   "iso": "TGO",
+   "level": "ADM2",
+   "source": "OpenStreetMap, Wambacher",
+   "year": "2017",
+   "licence": "Creative Commons Attribution-ShareAlike 2.0"
+  },
+  {
+   "iso": "TZA",
+   "level": "ADM0",
+   "source": "Sentinel-2 10-Meter Land Use/LandCover",
+   "year": "2021",
+   "licence": "Creative Commons Attribution 4.0 (CC BY 4.0)"
+  },
+  {
+   "iso": "TZA",
+   "level": "ADM1",
+   "source": "OpenStreetMap, Wambacher",
+   "year": "2015",
+   "licence": "Open Data Commons Open Database License 1.0"
+  },
+  {
+   "iso": "TZA",
+   "level": "ADM2",
+   "source": "Tanzania National Bureau of Statistics / UN OCHA ROSA, OCHA ROSA",
+   "year": "2021",
+   "licence": "Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)"
+  },
+  {
+   "iso": "UGA",
+   "level": "ADM0",
+   "source": "OpenStreetMap, Wambacher",
+   "year": "2017",
+   "licence": "Open Data Commons Open Database License 1.0"
+  },
+  {
+   "iso": "UGA",
+   "level": "ADM1",
+   "source": "OpenStreetMap, Wambacher",
+   "year": "2017",
+   "licence": "Open Data Commons Open Database License 1.0"
+  },
+  {
+   "iso": "UGA",
+   "level": "ADM2",
+   "source": "geoBoundaries, Wikimedia Commons",
+   "year": "2006",
+   "licence": "Public Domain"
+  },
+  {
+   "iso": "ZAF",
+   "level": "ADM0",
+   "source": "OCHA ROSEA, South African Municipal Demarcation Board",
+   "year": "2020",
+   "licence": "Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)"
+  },
+  {
+   "iso": "ZAF",
+   "level": "ADM1",
+   "source": "OCHA ROSEA, South African Municipal Demarcation Board",
+   "year": "2020",
+   "licence": "Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)"
+  },
+  {
+   "iso": "ZAF",
+   "level": "ADM2",
+   "source": "OCHA ROSEA, South African Municipal Demarcation Board",
+   "year": "2020",
+   "licence": "Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)"
+  },
+  {
+   "iso": "ZMB",
+   "level": "ADM0",
+   "source": "Disaster Management and Mitigation Unit (DMMU) Zambia, OCHA ROSEA",
+   "year": "2020",
+   "licence": "Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)"
+  },
+  {
+   "iso": "ZMB",
+   "level": "ADM1",
+   "source": "Zambia Data Hub",
+   "year": "2020",
+   "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)"
+  },
+  {
+   "iso": "ZMB",
+   "level": "ADM2",
+   "source": "GRID3, Office of the Surveyor General",
+   "year": "2020",
+   "licence": "Creative Commons Attribution 4.0 (CC BY 4.0)"
+  },
+  {
+   "iso": "ZWE",
+   "level": "ADM0",
+   "source": "Zimbabwe National Statistics Agency (ZIMSTAT www.zimstat.co.zw) Central Statistics Office, OCHA ROSEA",
+   "year": "2020",
+   "licence": "Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)"
+  },
+  {
+   "iso": "ZWE",
+   "level": "ADM1",
+   "source": "Zimbabwe National Statistics Agency (ZIMSTAT www.zimstat.co.zw) Central Statistics Office, OCHA ROSEA",
+   "year": "2020",
+   "licence": "Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)"
+  },
+  {
+   "iso": "ZWE",
+   "level": "ADM2",
+   "source": "Zimbabwe National Statistics Agency (ZIMSTAT www.zimstat.co.zw) Central Statistics Office, OCHA ROSEA",
+   "year": "2020",
+   "licence": "Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)"
+  }
+ ],
+ "boundaries_left_out": []
+}

@@ -1,0 +1,4 @@
+numpy>=2
+rasterio>=1.4
+shapely>=2.1
+pillow>=11

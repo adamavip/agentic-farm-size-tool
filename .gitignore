@@ -1,0 +1,34 @@
+# Secrets
+.env
+.env.*
+**/.env
+**/.env.*
+
+# Dependencies and builds
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+next-env.d.ts
+.vercel/
+
+# Python
+.venv/
+__pycache__/
+.pytest_cache/
+
+# Raw downloads (rebuilt by data-pipeline)
+data-pipeline/raw/
+# Published maps and survey records: get them from Zenodo
+/data/
+
+# Publisher copyright: do not redistribute
+docs/*.pdf
+
+# Test output
+coverage/
+*.log
+.DS_Store
+
+# Report build page (rebuilt by docs/report/build.mjs)
+docs/report/report.html
