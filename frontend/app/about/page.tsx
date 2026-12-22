@@ -44,6 +44,7 @@ export default function About() {
     <>
       <SiteHeader>
         <Link href="/" className="rounded-sm px-3 py-1.5 hover:bg-white/10">Assistant</Link>
+        <Link href="/docs" className="rounded-sm px-3 py-1.5 hover:bg-white/10">Docs</Link>
       </SiteHeader>
       <main className="mx-auto flex max-w-3xl flex-col gap-10 px-4 py-10 leading-relaxed">
         <header className="flex flex-col gap-3">

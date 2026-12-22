@@ -174,7 +174,7 @@ export function Chat({ chat, figures, areaNames, draft, setDraft, onOpenBrief, o
               </InputGroupAddon>
             </InputGroup>
           </form>
-          <p className="text-xs text-muted-foreground">An AI writes the text and can be wrong. Figures come from published maps. Please leave out personal details. <Link href="/about" className="text-brand-70 underline underline-offset-2">How it works</Link></p>
+          <p className="text-xs text-muted-foreground">An AI writes the text and can be wrong. Figures come from published maps. Please leave out personal details. <Link href="/about" className="text-brand-70 underline underline-offset-2">How it works</Link>{" · "}<Link href="/docs" className="text-brand-70 underline underline-offset-2">Prompt templates</Link></p>
         </div>
       </div>
     </MessageScrollerProvider>

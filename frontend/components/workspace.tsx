@@ -112,6 +112,7 @@ function Conversation({ name, onRestart }: { name: string; onRestart: () => void
         <button type="button" className={`${tab} lg:hidden ${view === "chat" ? on : ""}`} aria-pressed={view === "chat"} onClick={() => setView("chat")}>Ask</button>
         <button type="button" className={`${tab} ${view === "map" ? on : view === "chat" ? "lg:bg-brand-30 lg:text-brand-80 lg:hover:bg-brand-20" : ""}`} aria-pressed={!showBrief} onClick={() => setView("map")}>Map</button>
         <button type="button" className={`${tab} ${showBrief ? on : ""}`} aria-pressed={Boolean(showBrief)} disabled={!brief} onClick={() => setView("brief")}>Brief</button>
+        <Link href="/docs" className={`${tab} hidden sm:block`}>Docs</Link>
         <Link href="/about" className={`${tab} hidden sm:block`}>About</Link>
       </SiteHeader>
       <main className="print-root grid min-h-0 flex-1 lg:grid-cols-[minmax(0,1fr)_28rem]">
